@@ -1,0 +1,8 @@
+
+  Obs      NAME  BASIN  SEASON  MINPRESSURE  MAXWINDMPH  STARTDATE    ENDDATE  STORMLENGTH
+-----  --------  -----  ------  -----------  ----------  ---------  ---------  -----------
+    1  Agatha    EP       1980          932          90  10JUN1980  17JUN1980            7
+    2  Allen     AT       1980          899         190  31JUL1980  11AUG1980           11
+    3  Bob       AT       1979          986          80  10JUL1979  13JUL1979            3
+    4  Frederic  AT       1979          943         130  28AUG1979  14SEP1979           17
+

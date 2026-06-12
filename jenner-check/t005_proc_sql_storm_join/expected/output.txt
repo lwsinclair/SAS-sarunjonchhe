@@ -1,0 +1,8 @@
+Season      Name  Basin        BasinName  MaxWindMPH
+------  --------  -----  ---------------  ----------
+2018.0  Florence     AT         Atlantic       150.0
+2018.0      Lane     EP  Eastern Pacific       130.0
+2018.0   Michael     AT         Atlantic       160.0
+2017.0    Harvey     AT         Atlantic       130.0
+2017.0     Maria     AT         Atlantic       175.0
+2016.0   Matthew     AT         Atlantic       165.0

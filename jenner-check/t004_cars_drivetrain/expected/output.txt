@@ -1,0 +1,16 @@
+                                         Front-Wheel Drive Cars (relabeled FWD)                                         
+
+                                                   The FREQ Procedure
+
+                                              Cumulative    Cumulative
+Drive train type    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------------
+FWD                         9    100.00            9       100.00
+                                         Rear-Wheel Drive Cars (relabeled RWD)                                          
+
+                                                   The FREQ Procedure
+
+                                              Cumulative    Cumulative
+Drive train type    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------------
+RWD                         1    100.00            1       100.00

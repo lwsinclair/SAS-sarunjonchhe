@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_cars_drivetrain",
+  "source_file": "allpraticecodes.sas",
+  "source_blob_sha": "00fab49fbc33eb6d0097327d130c0fa437f0f419",
+  "source_commit": "9aa7a06963223797f068bb5dd8484d3c7d6a0d85",
+  "tier": "real_data",
+  "notes": "DO block output to front/rear datasets using sashelp.cars; drivetrain relabeling"
+}

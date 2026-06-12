@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-06-12T17:49:09.557034Z",
+  "_captured_run_id": "r_019ebcf2eaf87742942f9b483d2b740d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Option OBS changed to 100.",
+    "NOTE: DATA pg1_storm_summary",
+    "NOTE: Processing inline DATALINES (4 lines)",
+    "NOTE: Read 4 rows from DATALINES.",
+    "NOTE: Wrote pg1_storm_summary (4 rows, 11 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

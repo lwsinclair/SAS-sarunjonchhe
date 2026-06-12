@@ -1,0 +1,8 @@
+{
+  "bundle": "t005_proc_sql_storm_join",
+  "source_file": "allpraticecodes.sas",
+  "source_blob_sha": "00fab49fbc33eb6d0097327d130c0fa437f0f419",
+  "source_commit": "9aa7a06963223797f068bb5dd8484d3c7d6a0d85",
+  "tier": "mock_data",
+  "notes": "Activity 7.03: pg1.storm_summary and pg1.storm_basincodes replaced with inline mock; PROC SQL INNER JOIN with table aliases"
+}
